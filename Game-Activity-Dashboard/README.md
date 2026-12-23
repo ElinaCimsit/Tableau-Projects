@@ -77,7 +77,7 @@ These filters allow the analysis to be adjusted for different player segments an
 ## Key Insights
 
 - User activity varied noticeably across the analyzed months.
-- July showed the highest number of users in the period displayed.
+- The number of users peaked in April (around 155), dropped in July, and was lowest in December (around 100).
 - Average playtime reached its highest levels in June and October.
 - Younger age groups generally showed higher playtime than older groups.
 - Q2 and Q4 contained several of the strongest playtime values across the main age segments.
